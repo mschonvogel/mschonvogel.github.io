@@ -8,3 +8,11 @@ Thumbs.db
 *.svn
 .svn
 .svn/entries
+
+# Jekyll #
+_site
+.jekyll-cache
+.sass-cache
+vendor
+Gemfile.lock
+.bundle

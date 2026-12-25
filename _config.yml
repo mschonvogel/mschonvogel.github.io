@@ -1,0 +1,19 @@
+# schonvogel.com, built by GitHub Pages with Jekyll on every push.
+#
+#   _data/projects.yml   all projects, English and German
+#   _data/page.yml       all other texts, English and German
+#   _layouts/page.html   the layout, shared by both languages
+#
+# Preview on your own computer:
+#   bundle install
+#   bundle exec jekyll serve      then open http://localhost:4000
+
+title: Malte Schonvogel
+url: https://schonvogel.com
+baseurl: ""
+lang: en
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor

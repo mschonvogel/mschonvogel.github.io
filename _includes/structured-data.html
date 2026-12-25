@@ -1,0 +1,20 @@
+{%- comment -%} Describes the page for search engines and AI agents. Built from the same texts as the page. {%- endcomment -%}
+{%- capture me %}{"@id":"{{ site.url }}/#malte"}{% endcapture -%}
+{%- assign url = site.url | append: t.path -%}
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfilePage","@id":{{ url | jsonify }},"url":{{ url | jsonify }},"name":{{ s.name | append: " – " | append: t.role | jsonify }},"inLanguage":{{ page.lang | jsonify }},"dateModified":"{{ site.time | date: '%Y-%m-%d' }}","mainEntity":{{ me }}},
+{"@type":"Person","@id":"{{ site.url }}/#malte","name":{{ s.name | jsonify }},"url":"{{ site.url }}/","image":{{ image | jsonify }},"jobTitle":{{ t.role | jsonify }},"description":{{ t.description | jsonify }},"email":{{ s.email | jsonify }},"knowsLanguage":["de","en"],"knowsAbout":{{ t.knows | jsonify }},
+"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":{{ t.degree | jsonify }}},{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":{{ t.certificate | jsonify }}}],
+"makesOffer":[{% for service in t.services %}{"@type":"Offer","itemOffered":{"@type":"Service","name":{{ service.name | jsonify }},"description":{{ service.text | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+"sameAs":[{{ s.linkedin | jsonify }},{{ s.github | jsonify }}],"potentialAction":{"@type":"ReserveAction","name":{{ t.book | jsonify }},"target":{{ s.booking | jsonify }}}},
+{"@type":"ItemList","name":{{ t.previous | jsonify }},"itemListElement":[
+{%- for project in site.data.projects %}
+{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"CreativeWork","name":{{ project.title[page.lang] | default: project.title | jsonify }},"description":{{ project.text[page.lang][0] | jsonify }},"contributor":[
+	{%- for period in project.periods -%}
+		{"@type":"Role","roleName":{{ t.profession | jsonify }},"startDate":"{{ period.start }}"{% if period.end %},"endDate":"{{ period.end }}"{% endif %},"contributor":{{ me }}}{% unless forloop.last %},{% endunless %}
+	{%- endfor -%}
+]{% unless project.side_project %},"sourceOrganization":{"@type":"Organization","name":{{ project.client[page.lang] | default: project.client | jsonify }}}{% endunless %}{% if project.links %},"url":{{ project.links[0].url | jsonify }}{% endif %},"keywords":{% capture keywords %}{% for tech in project.tech %}{{ tech.list[page.lang] | default: tech.list }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endcapture %}{{ keywords | jsonify }}}}{% unless forloop.last %},{% endunless %}
+{%- endfor %}]}
+{%- for project in site.data.projects %}{% if project.quote %},
+{"@type":"Quotation","about":{{ me }},"creator":{"@type":"Person","name":{{ project.quote.name | jsonify }},"jobTitle":{{ project.quote.job | jsonify }}},"text":{{ project.quote.text | jsonify }},"inLanguage":"en"}{% endif %}{% endfor %}
+]}

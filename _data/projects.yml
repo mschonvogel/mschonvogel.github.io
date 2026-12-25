@@ -1,0 +1,456 @@
+# All projects, in the order in which they appear on the page.
+# A value that is the same in both languages is written once.
+# Otherwise it has an "en" and a "de" version.
+
+- id: weather
+  title:
+    en: "Weather app"
+    de: "Wetter-App"
+  client: "Undisclosed client"
+  periods:
+    - start: "2022-10"
+  text:
+    en:
+      - >-
+        A weather app that millions of people use every day, with forecasts, rain maps, severe-weather warnings, widgets and an Apple Watch app.
+      - >-
+        When I joined, the app had a lot of untested legacy code, which made every release a bit of a gamble. We started to gradually modularize the app and introduced The Composable Architecture in the process. Today it consists of more than 140 Swift packages and uses Swift 6 with strict concurrency. Unit tests now cover all of the business logic, snapshot tests cover the UI, and UI tests check the app as a whole. The app now works with all of Apple’s accessibility features, including VoiceOver and Dynamic Type.
+      - >-
+        My second focus is ad performance. I integrated several ad networks with header bidding and tuned them for revenue. I also introduced AI coding agents to our team of five, and we now use them every day. For automated code reviews, I wrote custom skills and instructions for our repository.
+    de:
+      - >-
+        Eine Wetter-App, die jeden Tag von Millionen Menschen genutzt wird, mit Vorhersagen, Regenkarten, Unwetterwarnungen, Widgets und einer App für die Apple Watch.
+      - >-
+        Als ich dazukam, hatte die App viel ungetesteten Legacy-Code, und jedes Release war ein kleines Glücksspiel. Wir haben angefangen, die App Schritt für Schritt zu modularisieren, und dabei The Composable Architecture eingeführt. Heute besteht sie aus mehr als 140 Swift Packages und nutzt Swift 6 mit Strict Concurrency. Unit-Tests decken inzwischen die gesamte Business-Logik ab, Snapshot-Tests die Oberfläche, und UI-Tests prüfen die App als Ganzes. Außerdem funktioniert die App jetzt mit allen Bedienungshilfen von Apple, darunter VoiceOver und Dynamic Type.
+      - >-
+        Mein zweiter Schwerpunkt sind die Werbeeinnahmen. Ich habe mehrere Werbenetzwerke mit Header Bidding eingebunden und auf Umsatz optimiert. Außerdem habe ich in unserem fünfköpfigen Team Coding-Agenten eingeführt, die wir inzwischen täglich nutzen. Für automatisierte Code-Reviews habe ich eigene Skills und Anweisungen für unser Repository geschrieben.
+  tech:
+    - list:
+        en: "Swift 6, SwiftUI, The Composable Architecture, Swift Concurrency, Swift Package Manager, WidgetKit, App Intents, watchOS, StoreKit 2, Google Mobile Ads, Prebid, Claude Code, Fastlane, unit, snapshot and UI tests"
+        de: "Swift 6, SwiftUI, The Composable Architecture, Swift Concurrency, Swift Package Manager, WidgetKit, App Intents, watchOS, StoreKit 2, Google Mobile Ads, Prebid, Claude Code, Fastlane, Unit-, Snapshot- und UI-Tests"
+
+- id: mail
+  title:
+    en: "Web.de, GMX, 1und1 and Mail.com"
+    de: "Web.de, GMX, 1und1 und Mail.com"
+  client: "United Internet AG"
+  icon: icon-1and1.webp
+  periods:
+    - start: "2022-01"
+      end: "2022-10"
+    - start: "2023-04"
+      end: "2024-06"
+  text:
+    en:
+      - >-
+        The mail apps of Web.de, GMX, 1und1 and Mail.com, used by millions of people every day. All four are built on one codebase that dates back to 2010.
+      - >-
+        As part of a team of ten, I worked on features such as the full-text search for mail, the onboarding and voucher codes in newsletters. I rewrote older Objective-C parts in Swift, including the PIN lock and the push notifications, and increased the coverage with unit and snapshot tests. In 2023, United Internet brought me back for a second contract.
+    de:
+      - >-
+        Die Mail-Apps von Web.de, GMX, 1und1 und Mail.com, die jeden Tag von Millionen Menschen genutzt werden. Alle vier basieren auf einer gemeinsamen Codebasis, die bis 2010 zurückreicht.
+      - >-
+        In einem zehnköpfigen Team habe ich unter anderem an der Volltextsuche für Mails, am Onboarding und an Gutscheincodes in Newslettern gearbeitet. Ältere Teile in Objective-C habe ich in Swift neu geschrieben, darunter die PIN-Sperre und die Push-Benachrichtigungen, und die Testabdeckung mit Unit- und Snapshot-Tests erhöht. 2023 hat mich United Internet für einen zweiten Auftrag zurückgeholt.
+  quote:
+    name: "Andreas Schmitt"
+    job: "Head of Mobile & App Development"
+    text: >-
+      From a technical point of view he can easily catch up even in complex projects and he brings in his past experience nicely. I would not hesitate a second to work again with him (and I hope we do in the future)
+  tech:
+    - list:
+        en: "Swift, Objective-C, UIKit, SwiftUI, Combine, VIPER, Unit tests, UI tests, Snapshot tests, Fastlane, Cocoapods, MailCore"
+        de: "Swift, Objective-C, UIKit, SwiftUI, Combine, VIPER, Unit-Tests, UI-Tests, Snapshot-Tests, Fastlane, Cocoapods, MailCore"
+
+- id: data4life
+  title: "Data4Life"
+  client: "D4L data4life gGmbH"
+  icon: icon-data4life.webp
+  periods:
+    - start: "2021-03"
+      end: "2021-12"
+  text:
+    en:
+      - >-
+        A health app for tracking symptoms, storing medical documents and taking part in research.
+      - >-
+        We moved the app from UIKit to SwiftUI and replaced the old app architecture with TCA to make testing easier and the development process faster. We split the app into more than 50 Swift packages and migrated them gradually. Part of the business logic was shared with the Android app through Kotlin Multiplatform. I also trained the team in SwiftUI and the new architecture, in pair programming and in-depth sessions.
+    de:
+      - >-
+        Eine Gesundheits-App, mit der Symptome erfasst und medizinische Dokumente gespeichert werden und über die an Forschungsprojekten teilgenommen werden kann.
+      - >-
+        Wir haben die App von UIKit auf SwiftUI umgestellt und die alte App-Architektur durch TCA ersetzt, um das Testen zu erleichtern und die Entwicklung zu beschleunigen. Dafür haben wir die App in mehr als 50 Swift Packages aufgeteilt und diese nach und nach migriert. Einen Teil der Business-Logik haben wir per Kotlin Multiplatform mit der Android-App geteilt. Außerdem habe ich das Team in SwiftUI und der neuen Architektur geschult, beim Pair Programming und in ausführlichen Sessions.
+  quote:
+    name: "Christian Haeringer"
+    job: "Director Engineering"
+    text: >-
+      Malte is always happy to share his extensive knowledge and has the communication skills to explain to tech and non-tech people, coach more junior team members and help to grow them.
+  tech:
+    - list:
+        en: "UIKit, SwiftUI, VIPER, The Composable Architecture, Unit tests, Fastlane, SnapKit, Push Notifications, Swift Package Manager, Sentry, HealthKit, Kotlin Multiplatform"
+        de: "UIKit, SwiftUI, VIPER, The Composable Architecture, Unit-Tests, Fastlane, SnapKit, Push-Benachrichtigungen, Swift Package Manager, Sentry, HealthKit, Kotlin Multiplatform"
+  screenshots:
+    shape: tall
+    width: 465
+    height: 1006
+    images:
+      - file: data4life-digital
+        alt:
+          en: "welcome screen"
+          de: "Startbildschirm"
+      - file: data4life-documents
+        alt:
+          en: "health documents"
+          de: "Gesundheitsdokumente"
+      - file: data4life-symptom-tracker
+        alt:
+          en: "symptom tracker"
+          de: "Symptom-Tracker"
+      - file: data4life-content-library
+        alt:
+          en: "health library"
+          de: "Gesundheitsbibliothek"
+
+- id: haspajoker
+  title: "HaspaJoker"
+  client: "S-Markt & Mehrwert GmbH (Sparkasse)"
+  icon: icon-sparkasse.webp
+  periods:
+    - start: "2019-12"
+      end: "2020-05"
+    - start: "2021-02"
+      end: "2021-12"
+  text:
+    en:
+      - >-
+        The loyalty app of Hamburger Sparkasse, with local discounts, concert tickets and travel booking. As a white-label app, it was also offered to other partners.
+      - >-
+        I refactored the codebase to make it testable, introduced snapshot tests, automated recurring tasks and built new features such as cashback. In 2021 I returned to advise and coach the team and to review its code every week.
+    de:
+      - >-
+        Die Vorteils-App der Hamburger Sparkasse mit Rabatten in der Region, Konzertkarten und Reisebuchung. Als White-Label-App wurde sie auch anderen Partnern angeboten.
+      - >-
+        Ich habe die Codebasis so umgebaut, dass sie testbar wurde, Snapshot-Tests eingeführt, wiederkehrende Aufgaben automatisiert und neue Funktionen wie Cashback entwickelt. 2021 kam ich zurück, um das Team zu beraten und zu coachen und jede Woche Code-Reviews zu machen.
+  tech:
+    - list:
+        en: "RxSwift, Fastlane, Alamofire, SwiftLint, SnapKit, MVVM, AppCenter, SwiftGen, Coordinator, Snapshot tests, Unit tests"
+        de: "RxSwift, Fastlane, Alamofire, SwiftLint, SnapKit, MVVM, AppCenter, SwiftGen, Coordinator, Snapshot-Tests, Unit-Tests"
+  links:
+    - url: https://apps.apple.com/de/app/haspajoker/id1174779082?l=en
+      label:
+        en: "HaspaJoker on the App Store"
+        de: "HaspaJoker im App Store"
+
+- id: seeya
+  title: "SeeYa"
+  client:
+    en: "Side project"
+    de: "Nebenprojekt"
+  side_project: true
+  icon: icon-seeya.webp
+  periods:
+    - start: "2021-01"
+      end: "2021-03"
+  text:
+    en:
+      - >-
+        An app that makes planning with friends super easy. Every get-together automatically gets its own group chat.
+      - >-
+        Users signed up with their phone number and invited people from their contacts. Guests could RSVP and got a reminder before the event started. In the chat, everyone could create polls, react to messages and share their live location.
+    de:
+      - >-
+        Eine App, die das Planen mit Freunden super einfach macht. Zu jedem Treffen wird automatisch ein Gruppenchat angelegt.
+      - >-
+        Die Nutzer meldeten sich mit ihrer Telefonnummer an und luden Leute aus ihren Kontakten ein. Gäste konnten zu- oder absagen und wurden vor Beginn des Treffens erinnert. Im Chat konnten alle Umfragen erstellen, auf Nachrichten reagieren und ihren Live-Standort teilen.
+  tech:
+    - list:
+        en: "UIKit, RxSwift, MVVM, Firebase, Firestore, Storage, Cloud Functions, OneSignal, Unit tests, Fastlane, SnapKit, Push Notifications, Cocoapods"
+        de: "UIKit, RxSwift, MVVM, Firebase, Firestore, Storage, Cloud Functions, OneSignal, Unit-Tests, Fastlane, SnapKit, Push-Benachrichtigungen, Cocoapods"
+
+- id: live
+  title:
+    en: "Social media app"
+    de: "Social-Media-App"
+  client: "Undisclosed client"
+  periods:
+    - start: "2019-12"
+      end: "2021-02"
+  text:
+    en:
+      - >-
+        A kind of Instagram: a public feed of photos, text and live video. Posts are deleted after two days.
+      - >-
+        I built the iOS app from scratch, as its only iOS developer. The feed updated in real time: viewers could watch a post being typed before it was published, and emoji reactions to a live stream appeared on everyone’s screen. Users could also post photos straight from other apps, mention each other in comments and report other users. Selected users could sell products in the feed, and anyone could buy them with Apple Pay, even without an account.
+    de:
+      - >-
+        Eine Art Instagram: ein öffentlicher Feed mit Fotos, Texten und Live-Videos. Beiträge werden nach zwei Tagen gelöscht.
+      - >-
+        Ich habe die iOS-App als einziger iOS-Entwickler von Grund auf gebaut. Der Feed aktualisierte sich in Echtzeit: Man konnte dabei zusehen, wie ein Beitrag getippt wurde, bevor er veröffentlicht war, und Emoji-Reaktionen auf einen Livestream erschienen bei allen auf dem Bildschirm. Nutzer konnten auch Fotos direkt aus anderen Apps posten, einander in Kommentaren erwähnen und andere Nutzer melden. Ausgewählte Nutzer konnten im Feed Produkte verkaufen, und jeder konnte sie mit Apple Pay kaufen, auch ohne Konto.
+  tech:
+    - list:
+        en: "WebSocket, WebRTC, Mediasoup, RxSwift, Fastlane, SnapKit, Push Notifications, Apple Pay, Stripe, MVVM, Unit tests"
+        de: "WebSocket, WebRTC, Mediasoup, RxSwift, Fastlane, SnapKit, Push-Benachrichtigungen, Apple Pay, Stripe, MVVM, Unit-Tests"
+
+- id: bunch
+  title: "Bunch"
+  client: "12grapes GmbH"
+  icon: icon-bunch.webp
+  periods:
+    - start: "2020-08"
+      end: "2020-10"
+  text:
+    en:
+      - >-
+        An AI coach that taught leadership skills in short daily tips.
+      - >-
+        I joined to develop new features and reduce technical debt. I built a backend with a REST API, moved some of the business logic there and introduced Combine with MVVM. That made the app faster and easier to maintain and test.
+      - >-
+        Users could read the daily tips or listen to them, search for topics and share what they liked. The backend recommended tips based on their experience, their team and what they had listened to and liked. The app also connected to their calendar. I added a way to share the personal leadership profile as an image.
+    de:
+      - >-
+        Ein KI-Coach, mit dem Führungskompetenzen in kurzen täglichen Tipps vermittelt werden.
+      - >-
+        Ich kam dazu, um neue Funktionen zu entwickeln und technische Schulden abzubauen. Ich habe ein Backend mit REST-API gebaut, einen Teil der Business-Logik dorthin verlagert und Combine mit MVVM eingeführt. Dadurch wurde die App schneller und ließ sich leichter warten und testen.
+      - >-
+        Nutzer konnten die täglichen Tipps lesen oder anhören, nach Themen suchen und teilen, was ihnen gefiel. Das Backend empfahl Tipps passend zu ihrer Erfahrung, ihrem Team und dem, was sie sich angehört und gelikt hatten. Die App ließ sich auch mit dem Kalender verbinden. Außerdem habe ich eine Funktion gebaut, mit der man das persönliche Leadership-Profil als Bild teilen konnte.
+  tech:
+    - list:
+        en: "SwiftUI, Combine, MVVM, AVFoundation, In-App Purchase Subscriptions, Fastlane, Unit tests, Firebase Firestore, Firebase Cloud Functions, Firebase Authentication, Firebase Cloud Storage, Google App Engine, TypeScript, Node.js, Redis, Airtable"
+        de: "SwiftUI, Combine, MVVM, AVFoundation, In-App-Abos, Fastlane, Unit-Tests, Firebase Firestore, Firebase Cloud Functions, Firebase Authentication, Firebase Cloud Storage, Google App Engine, TypeScript, Node.js, Redis, Airtable"
+  links:
+    - url: https://bunch.ai
+      label:
+        en: "Bunch website"
+        de: "Website von Bunch"
+
+- id: sonamedic
+  title: "Sonamedic"
+  client: "Sonamedic GmbH"
+  icon: icon-sonamedic.webp
+  periods:
+    - start: "2020-06"
+      end: "2020-08"
+  text:
+    en:
+      - >-
+        A meditation and sleep app with audio sessions and subscriptions.
+    de:
+      - >-
+        Eine Meditations- und Schlaf-App mit Audio-Sessions und Abos.
+  tech:
+    - list:
+        en: "SwiftUI, Combine, AVFoundation, The Composable Architecture, In-App Purchase Subscriptions, Fastlane, Firebase, Unit tests"
+        de: "SwiftUI, Combine, AVFoundation, The Composable Architecture, In-App-Abos, Fastlane, Firebase, Unit-Tests"
+
+- id: wombat
+  title: "Wombat"
+  client: "Spielworks GmbH"
+  icon: icon-wombat.webp
+  periods:
+    - start: "2019-07"
+      end: "2019-12"
+  text:
+    en:
+      - >-
+        A crypto wallet for the EOS blockchain, made for everyday use.
+      - >-
+        Spielworks hired me to start the iOS app. I designed the architecture, built the app up to the beta and then hired the developer who took over. Users created an EOS account in three steps, and the app backed up their encrypted private key to their own cloud storage, such as Google Drive. They could send and receive tokens, also by QR code, and protect the wallet with a PIN or biometrics. A version without ads was available as an in-app purchase.
+      - >-
+        One of the core features was the DApp browser. It sat between a decentralized app and the user’s EOS account, and showed a simple interface for signing transactions.
+    de:
+      - >-
+        Ein Krypto-Wallet für die EOS-Blockchain, das für den alltäglichen Gebrauch entwickelt wurde.
+      - >-
+        Spielworks hat mich beauftragt, die iOS-App aufzusetzen. Ich habe die Architektur entworfen, die App bis zur Beta gebaut und dann den Entwickler eingestellt, der sie übernommen hat. Nutzer legten in drei Schritten ein EOS-Konto an, und die App sicherte ihren verschlüsselten privaten Schlüssel in ihrem eigenen Cloud-Speicher, zum Beispiel Google Drive. Sie konnten Token senden und empfangen, auch per QR-Code, und das Wallet mit PIN oder Biometrie schützen. Eine Version ohne Werbung gab es als In-App-Kauf.
+      - >-
+        Eine der Kernfunktionen war der DApp-Browser. Er vermittelte zwischen dezentralen Apps und dem EOS-Konto des Nutzers und bot eine einfache Oberfläche zum Signieren von Transaktionen.
+  tech:
+    - list:
+        en: "In-App-Purchases, EOS Blockchain, AES Cryptography, Sign in with Apple, Facebook, Twitter and Email, Firebase, Crashlytics, RxSwift, MVVM, Google Drive, Dropbox, Unit tests"
+        de: "In-App-Käufe, EOS-Blockchain, AES-Verschlüsselung, Anmeldung mit Apple, Facebook, Twitter und E-Mail, Firebase, Crashlytics, RxSwift, MVVM, Google Drive, Dropbox, Unit-Tests"
+
+- id: fitness
+  title: "My Fitness Video"
+  client: "Fitness First"
+  icon: icon-myfitnessvideo.webp
+  periods:
+    - start: "2019-01"
+      end: "2019-05"
+  text:
+    en:
+      - >-
+        A subscription video portal by Fitness First with workouts and training programs.
+      - >-
+        Another developer and I built the whole platform on AWS: the backend, the web app and the admin system for content and customers. On the backend I worked mostly on payments, subscriptions, voucher codes and user accounts.
+      - >-
+        We designed the platform for scalability and security. The web app was rendered on the server and optimized for mobile. It streamed the videos, recommended new ones based on what users watched, and handled subscriptions and voucher codes.
+    de:
+      - >-
+        Ein Videoportal von Fitness First mit Workouts und Trainingsprogrammen im Abo.
+      - >-
+        Ein weiterer Entwickler und ich haben die gesamte Plattform auf AWS gebaut: das Backend, die Web-App und das Admin-System für Inhalte und Kunden. Im Backend habe ich vor allem an Zahlungen, Abos, Gutscheincodes und Benutzerkonten gearbeitet.
+      - >-
+        Wir haben die Plattform auf Skalierbarkeit und Sicherheit ausgelegt. Die Web-App wurde auf dem Server gerendert und war für Mobilgeräte optimiert. Sie streamte die Videos, schlug passend zum bisher Angesehenen neue vor und verwaltete Abos und Gutscheincodes.
+  tech:
+    - list: "Nuxt.js, Vue.js, Bootstrap, Node.js, GraphQL, Webpack, Serverless, AWS Lambda, AWS Cognito, AWS S3, AWS CloudFront, AWS CloudFormation, AWS AppSync, AWS Kinesis, AWS RDS, AWS SES"
+  links:
+    - url: https://www.myfitnessvideo.com
+      label:
+        en: "My Fitness Video website"
+        de: "Website von My Fitness Video"
+
+- id: vantik
+  title: "Vantik"
+  client: "Vantik GmbH"
+  icon: icon-vantik.webp
+  periods:
+    - start: "2018-01"
+      end: "2019-01"
+  text:
+    en:
+      - >-
+        A private pension product.
+      - >-
+        After contracting for Vantik, I joined full-time as head of frontend development and built up the frontend stack and team. We delivered the customer web app, the admin tool, the website and the iOS app. As a banking product, it had to comply with the rules of BaFin, the German financial regulator.
+      - >-
+        The registration in the web app was split into small steps, from personal details and tax information to the identity check and the first deposit. Customers could then deposit and withdraw money, set up a savings plan and manage their account with multi-factor authentication. The iOS app showed their balance and handled deposits and withdrawals.
+    de:
+      - >-
+        Ein Produkt für die private Altersvorsorge.
+      - >-
+        Nach einem Freelance-Auftrag für Vantik bin ich als Head of Frontend Development fest eingestiegen und habe den Frontend-Stack und das Team aufgebaut. Wir haben die Web-App für Kunden, das Admin-Tool, die Website und die iOS-App entwickelt. Als Bankprodukt musste alles den Vorgaben der BaFin entsprechen.
+      - >-
+        Die Registrierung in der Web-App war in kleine Schritte aufgeteilt, von persönlichen Daten und Steuerangaben bis zur Identitätsprüfung und der ersten Einzahlung. Danach konnten Kunden Geld ein- und auszahlen, einen Sparplan einrichten und ihr Konto mit Multi-Faktor-Authentifizierung verwalten. In der iOS-App sah man den Kontostand und konnte Geld ein- und auszahlen.
+  tech:
+    - list: "Vue.js, Bootstrap, Express.js, Node.js, Webpack, AWS Cognito, AWS CloudFormation, AWS CloudFront, AWS S3, AWS Lambda, Prismic.io (Headless CMS), Pug"
+    - label: { en: "iOS app", de: "iOS-App" }
+      list:
+        en: "Swift, UIKit, Alamofire, RxSwift, MVVM, Reactive programming"
+        de: "Swift, UIKit, Alamofire, RxSwift, MVVM, Reaktive Programmierung"
+
+- id: famii
+  title: "Famii"
+  client: "Boston Consulting Group"
+  icon: icon-famii.webp
+  periods:
+    - start: "2017-05"
+      end: "2018-01"
+  text:
+    en:
+      - >-
+        A family planner for iPhone and iPad that Boston Consulting Group made for a Swiss insurance company.
+      - >-
+        I was part of a team put together by functionalaesthetics. I built the login, the task lists, recurring events and reminders, and a guided tour for new users. The core of the app was an elaborate calendar, optimized for both iPhone and iPad.
+      - >-
+        The app helped families plan their everyday life. Every family member had a profile, and they could share events and task lists, import existing calendars and send each other private messages.
+    de:
+      - >-
+        Ein Familienplaner für iPhone und iPad, der von der Boston Consulting Group für eine Schweizer Versicherung entwickelt wurde.
+      - >-
+        Ich gehörte zu einem Team, das functionalaesthetics zusammengestellt hatte. Ich habe den Login, die Aufgabenlisten, wiederkehrende Termine und Erinnerungen sowie eine Einführungstour für neue Nutzer gebaut. Der Kern der App war ein umfangreicher Kalender, optimiert für iPhone und iPad.
+      - >-
+        Die App half Familien, ihren Alltag zu planen. Jedes Familienmitglied hatte ein Profil. Gemeinsam konnten sie Termine und Aufgabenlisten teilen, bestehende Kalender importieren und einander private Nachrichten schicken.
+  tech:
+    - list:
+        en: "Swift, UIKit, Fastlane, RxSwift, MVVM, Reactive programming, Alamofire, AlamofireImage, SwiftLint, SnapKit, Firebase, BuddyBuild, Core Text, Core Telephony, Quartz Core, AVFoundation, Core Media, Core Video"
+        de: "Swift, UIKit, Fastlane, RxSwift, MVVM, Reaktive Programmierung, Alamofire, AlamofireImage, SwiftLint, SnapKit, Firebase, BuddyBuild, Core Text, Core Telephony, Quartz Core, AVFoundation, Core Media, Core Video"
+
+- id: wine
+  title: "Wine in Black"
+  client: "Wine in Black GmbH"
+  icon: icon-wine-in-black.webp
+  periods:
+    - start: "2016-01"
+      end: "2017-05"
+  text:
+    en:
+      - >-
+        The app of an online wine shop with a small, constantly changing selection.
+      - >-
+        I built the app with one other developer. It kept all available wines on the device and synced them at launch, so browsing, search and filters responded instantly, even offline. I also built a new REST API, because the shop system was being replaced at the same time.
+      - >-
+        The app covered everything from campaigns and product pages to checkout and order history. We implemented multiple payment methods, and customers could switch between the shops of different countries. In 2024 I built a new version of the app, based on the web shop.
+    de:
+      - >-
+        Die App eines Online-Weinshops mit einem kleinen, ständig wechselnden Sortiment.
+      - >-
+        Ich habe die App mit einem weiteren Entwickler gebaut. Sie speicherte alle verfügbaren Weine auf dem Gerät und synchronisierte sie beim Start, sodass Stöbern, Suche und Filter sofort reagierten, auch offline. Außerdem habe ich eine neue REST-API gebaut, weil gleichzeitig das Shopsystem ersetzt wurde.
+      - >-
+        Die App deckte alles ab, von Kampagnen und Produktseiten bis zu Checkout und Bestellhistorie. Wir haben mehrere Zahlungsarten umgesetzt, und Kunden konnten zwischen den Shops verschiedener Länder wechseln. 2024 habe ich eine neue Version der App gebaut, die auf dem Webshop basiert.
+  tech:
+    - list:
+        en: "Swift, UIKit, push notifications, custom transitions, REST API"
+        de: "Swift, UIKit, Push-Benachrichtigungen, Custom Transitions, REST-API"
+  links:
+    - url: https://www.wine-in-black.de
+      label:
+        en: "Wine in Black website"
+        de: "Website von Wine in Black"
+  screenshots:
+    shape: wide
+    width: 1008
+    height: 672
+    images:
+      - file: wineinblack-categories
+        alt:
+          en: "categories"
+          de: "Kategorien"
+      - file: wineinblack-detail-top
+        alt:
+          en: "product page"
+          de: "Produktseite"
+      - file: wineinblack-filters
+        alt:
+          en: "filters"
+          de: "Filter"
+      - file: wineinblack-search
+        alt:
+          en: "search"
+          de: "Suche"
+
+- id: foyer
+  title: "Foyer"
+  client: "universeiscool UG"
+  icon: icon-foyer.webp
+  periods:
+    - start: "2014-01"
+      end: "2015-12"
+  text:
+    en:
+      - >-
+        A social app for combining photos and text into stories.
+      - >-
+        I built the iOS app, the web version and the backend. The app had its own image editor for cropping, rotating and filtering photos. A layout algorithm arranged the photos and text, so that each story looked different and worked on any device.
+      - >-
+        Users could like, share and comment on stories. The feed showed stories from people they followed, and the discover section showed stories from everyone else.
+    de:
+      - >-
+        Eine Social-App, in der Fotos und Texte zu Storys verbunden werden.
+      - >-
+        Ich habe die iOS-App, die Webversion und das Backend gebaut. Die App hatte einen eigenen Bildeditor zum Zuschneiden, Drehen und Filtern von Fotos. Ein Layout-Algorithmus ordnete Fotos und Texte an, sodass jede Story anders aussah und auf jedem Gerät funktionierte.
+      - >-
+        Nutzer konnten Storys liken, teilen und kommentieren. Der Feed zeigte Storys von Leuten, denen sie folgten, und der Entdecken-Bereich die von allen anderen.
+  tech:
+    - list:
+        en: "Swift, Webversion realised with angular.js, Backend written in Node.js, Neo4j Graph Database"
+        de: "Swift, Webversion mit angular.js, Backend mit Node.js, Neo4j-Graphdatenbank"
+  screenshots:
+    shape: wide
+    width: 1008
+    height: 672
+    images:
+      - file: foyer-newsfeed
+        alt:
+          en: "news feed"
+          de: "Newsfeed"
+      - file: foyer-story-1
+        alt:
+          en: "story page"
+          de: "Story-Seite"
+      - file: foyer-story-edit
+        alt:
+          en: "story editor"
+          de: "Story-Editor"
+      - file: foyer-discover-stories
+        alt:
+          en: "discover section"
+          de: "Entdecken-Bereich"

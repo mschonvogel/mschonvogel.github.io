@@ -1,0 +1,11 @@
+{%- for period in project.periods -%}
+	{%- unless forloop.first %}, {% endunless -%}
+	{%- unless period.end %}{{ t.since }} {% endunless -%}
+	{%- assign parts = period.start | split: "-" -%}
+	{%- assign month = parts[1] | plus: 0 | minus: 1 -%}
+	{{ t.months[month] }} {{ parts[0] }}
+	{%- if period.end -%}
+		{%- assign parts = period.end | split: "-" -%}
+		{%- assign month = parts[1] | plus: 0 | minus: 1 %} – {{ t.months[month] }} {{ parts[0] -}}
+	{%- endif -%}
+{%- endfor -%}

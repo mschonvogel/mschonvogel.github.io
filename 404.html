@@ -1,0 +1,22 @@
+---
+permalink: /404.html
+---
+{%- assign en = site.data.page.en -%}
+{%- assign de = site.data.page.de -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	{% include head-basics.html root="/" %}
+	<title>{{ en.not_found.title }} – {{ site.data.page.shared.name }}</title>
+	<meta name="robots" content="noindex">
+</head>
+<body>
+	<main class="landing missing">
+		<div class="intro">
+			<h1>{{ en.not_found.title }}</h1>
+			<p>{{ en.not_found.text }} <a href="/">{{ en.not_found.home }}</a></p>
+			<p lang="de">{{ de.not_found.text }} <a href="/de/">{{ de.not_found.home }}</a></p>
+		</div>
+	</main>
+</body>
+</html>

@@ -1,0 +1,87 @@
+# Everything on the page except the projects.
+
+shared:
+  name: Malte Schonvogel
+  email: malte@schonvogel.com
+  booking: https://cal.com/schonvogel/project
+  linkedin: https://www.linkedin.com/in/schonvogel
+  recommendations: https://www.linkedin.com/in/schonvogel/details/recommendations/
+  github: https://github.com/mschonvogel
+
+en:
+  path: /
+  root: ""      # from this page to the top folder
+  locale: en_US
+  other: { lang: de, label: Deutsch, link: de/ }
+
+  role: Software developer for iOS, web and AI
+  description: Freelance software developer for iOS, web and AI, with more than 15 years of experience. Available for new projects.
+  social_image: social.png
+  intro: >-
+    I’ve been designing and developing apps, websites and backends for more than 15 years. For client work, I mainly focus on <strong>native iOS apps</strong>, but I enjoy working on <strong>AI agents</strong>, <strong>backends</strong> and <strong>frontends</strong> just as much. I’ve worked for startups and large companies, in big teams and on my own.
+  book: Book a call
+  write: Email me
+  subject: Project inquiry
+  available: Available for freelance projects. I speak German and English.
+  previous: Previous projects
+  contact: Tell me about your project
+
+  since: Since
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  built_with: Built with
+  screenshots: screenshots
+  on_linkedin: on LinkedIn
+  close: Close
+  not_found: { title: Page not found, text: This page doesn’t exist., home: Go to the start page }
+
+  # Only in the structured data for search engines and AI agents
+  profession: Software developer
+  knows: [iOS apps, Swift, SwiftUI, The Composable Architecture, AI agents, Backend development, Frontend development, TypeScript]
+  degree: Bachelor’s degree in computer science
+  certificate: Certified media designer
+  services:
+    - name: iOS app development
+      text: Native iOS apps in Swift, as a freelance project.
+    - name: Web and backend development
+      text: Websites, web apps and backends, as a freelance project.
+    - name: AI agent development
+      text: AI agents, as a freelance project.
+
+de:
+  path: /de/
+  root: ../
+  locale: de_DE
+  other: { lang: en, label: English, link: ../ }
+
+  role: Softwareentwickler für iOS, Web und KI
+  description: Freiberuflicher Softwareentwickler für iOS, Web und KI mit mehr als 15 Jahren Erfahrung. Verfügbar für neue Projekte.
+  social_image: social-de.png
+  intro: >-
+    Seit mehr als 15 Jahren gestalte und entwickle ich Apps, Websites und Backends. Für Kunden arbeite ich vor allem an <strong>nativen iOS-Apps</strong>, aber genauso gern an <strong>KI-Agenten</strong>, <strong>Backends</strong> und <strong>Frontends</strong>. Ich habe für Start-ups und große Unternehmen gearbeitet, in großen Teams und allein.
+  book: Termin buchen
+  write: E-Mail schreiben
+  subject: Projektanfrage
+  available: Verfügbar für freiberufliche Projekte. Ich spreche Deutsch und Englisch.
+  previous: Bisherige Projekte
+  contact: Worum geht es in Ihrem Projekt?
+
+  since: Seit
+  months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]
+  built_with: Umgesetzt mit
+  screenshots: Screenshots
+  on_linkedin: auf LinkedIn
+  close: Schließen
+  not_found: { title: Seite nicht gefunden, text: Diese Seite gibt es nicht., home: Zur Startseite }
+
+  # Nur in den strukturierten Daten für Suchmaschinen und KI-Agenten
+  profession: Softwareentwickler
+  knows: [iOS-Apps, Swift, SwiftUI, The Composable Architecture, KI-Agenten, Backend-Entwicklung, Frontend-Entwicklung, TypeScript]
+  degree: Bachelor in Informatik
+  certificate: Ausgebildeter Mediengestalter
+  services:
+    - name: iOS-App-Entwicklung
+      text: Native iOS-Apps in Swift, als freiberufliches Projekt.
+    - name: Web- und Backend-Entwicklung
+      text: Websites, Web-Apps und Backends, als freiberufliches Projekt.
+    - name: Entwicklung von KI-Agenten
+      text: KI-Agenten, als freiberufliches Projekt.

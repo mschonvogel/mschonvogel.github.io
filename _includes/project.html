@@ -1,0 +1,37 @@
+{%- assign title = project.title[page.lang] | default: project.title -%}
+<article class="project" id="{{ project.id }}">
+				<header>
+					{% if project.icon %}<img class="icon" src="{{ t.root }}assets/web/{{ project.icon }}" width="96" height="96" alt="">{% else %}<span class="icon blank">{% include icon-placeholder.svg %}</span>{% endif %}
+					<div>
+						<h3>{{ title | escape }}</h3>
+						<p class="meta">{{ project.client[page.lang] | default: project.client | escape }}<br><span class="dates">{% include dates.html %}</span></p>
+					</div>
+				</header>
+				{%- for paragraph in project.text[page.lang] %}
+				<p>{{ paragraph | escape }}</p>
+				{%- endfor %}
+				{%- if project.quote %}
+				<figure>
+					<blockquote{% unless page.lang == "en" %} lang="en"{% endunless %}>{{ project.quote.text | escape }}</blockquote>
+					<figcaption>{{ project.quote.name }}, {{ project.quote.job | escape }}, <a href="{{ s.recommendations }}">{{ t.on_linkedin }}</a></figcaption>
+				</figure>
+				{%- endif %}
+				{%- for tech in project.tech %}
+				<p class="tech"><span>{{ tech.label[page.lang] | default: tech.label | default: t.built_with }}</span> {{ tech.list[page.lang] | default: tech.list | escape }}</p>
+				{%- endfor %}
+				{%- if project.links %}
+				<p class="links">{% for link in project.links %}<a href="{{ link.url }}">{{ link.label[page.lang] | default: link.label }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+				{%- endif %}
+				{%- if project.screenshots %}
+				{%- assign shots = project.screenshots %}
+				<div class="shots {{ shots.shape }}" role="group" aria-label="{{ title }} {{ t.screenshots }}">
+					{%- for image in shots.images %}
+					<button class="shot" popovertarget="{{ image.file }}"><img src="{{ t.root }}assets/web/{{ image.file }}.avif" width="{{ shots.width }}" height="{{ shots.height }}" loading="lazy" alt="{{ title }}: {{ image.alt[page.lang] | default: image.alt }}"></button>
+					{%- endfor %}
+				</div>
+				{%- for image in shots.images %}
+				{%- capture alt %}{{ title }}: {{ image.alt[page.lang] | default: image.alt }}{% endcapture %}
+				<div class="large {{ shots.shape }}" id="{{ image.file }}" popover role="dialog" aria-label="{{ alt }}"><button popovertarget="{{ image.file }}" popovertargetaction="hide" aria-label="{{ t.close }}" autofocus><img src="{{ t.root }}assets/web/{{ image.file }}-large.avif" loading="lazy" alt="{{ alt }}"></button></div>
+				{%- endfor %}
+				{%- endif %}
+			</article>
