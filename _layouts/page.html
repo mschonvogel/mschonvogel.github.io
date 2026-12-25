@@ -4,6 +4,7 @@
 {%- assign title = s.name | append: " – " | append: t.role | escape -%}
 {%- assign description = t.description | escape -%}
 {%- assign image = site.url | append: "/assets/web/" | append: t.social_image -%}
+{%- capture other_link %}<a href="{{ t.other.link }}" hreflang="{{ t.other.lang }}">{% endcapture -%}
 {%- capture mailto %}mailto:{{ s.email }}?subject={{ t.subject | uri_escape }}{% endcapture -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
@@ -44,7 +45,7 @@
 			<p class="role">{{ t.role }}</p>
 			<p class="pitch">{{ t.intro }}</p>
 			<p class="cta"><a class="button" href="{{ s.booking }}">{{ t.book }}</a> <a class="button secondary" href="{{ mailto }}">{{ t.write }}</a></p>
-			<p class="available">{{ t.available }} <a href="#projects">{{ t.previous }}</a></p>
+			<p class="available">{{ t.available | replace: "<a>", other_link }} <a href="#projects">{{ t.previous }}</a></p>
 		</div>
 		<div class="corners">
 			<p><a href="{{ s.linkedin }}">linkedin</a> <a href="{{ s.github }}">github</a></p>

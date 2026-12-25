@@ -23,7 +23,7 @@ en:
   book: Book a call
   write: Email me
   subject: Project inquiry
-  available: Available for freelance projects. I speak German and English.
+  available: Available for freelance projects. I speak <a>German</a> and English.   # <a> links to the other language
   previous: Previous projects
   contact: Tell me about your project
 
@@ -62,7 +62,7 @@ de:
   book: Termin buchen
   write: E-Mail schreiben
   subject: Projektanfrage
-  available: Verfügbar für freiberufliche Projekte. Ich spreche Deutsch und Englisch.
+  available: Verfügbar für freiberufliche Projekte. Ich spreche Deutsch und <a>Englisch</a>.
   previous: Bisherige Projekte
   contact: Worum geht es in Ihrem Projekt?
 
