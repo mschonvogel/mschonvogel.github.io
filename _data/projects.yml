@@ -43,14 +43,14 @@
   text:
     en:
       - >-
-        The mail apps of Web.de, GMX, 1und1 and Mail.com, used by millions of people every day. All four are built on one codebase that dates back to 2010.
+        The mail apps of Web.de, GMX, 1und1 and Mail.com are used by millions of people every day. All four are built on one codebase that dates back to 2010.
       - >-
-        As part of a team of ten, I worked on features such as the full-text search for mail, the onboarding and voucher codes in newsletters. I rewrote older Objective-C parts in Swift, including the PIN lock and the push notifications, and increased the coverage with unit and snapshot tests. In 2023, United Internet brought me back for a second contract.
+        I worked on features such as the full-text search for mail, the onboarding and voucher codes in newsletters. I rewrote older Objective-C parts in Swift, including the PIN lock and the push notifications, and increased the coverage with unit and snapshot tests. The team had ten members. In 2023, United Internet brought me back for a second contract.
     de:
       - >-
-        Die Mail-Apps von Web.de, GMX, 1und1 und Mail.com, die jeden Tag von Millionen Menschen genutzt werden. Alle vier basieren auf einer gemeinsamen Codebasis, die bis 2010 zurückreicht.
+        Die Mail-Apps von Web.de, GMX, 1und1 und Mail.com werden jeden Tag von Millionen Menschen genutzt. Alle vier basieren auf einer gemeinsamen Codebasis, die bis 2010 zurückreicht.
       - >-
-        In einem zehnköpfigen Team habe ich unter anderem an der Volltextsuche für Mails, am Onboarding und an Gutscheincodes in Newslettern gearbeitet. Ältere Teile in Objective-C habe ich in Swift neu geschrieben, darunter die PIN-Sperre und die Push-Benachrichtigungen, und die Testabdeckung mit Unit- und Snapshot-Tests erhöht. 2023 hat mich United Internet für einen zweiten Auftrag zurückgeholt.
+        Ich habe unter anderem an der Volltextsuche für Mails, am Onboarding und an Gutscheincodes in Newslettern gearbeitet. Ältere Teile in Objective-C habe ich in Swift neu geschrieben, darunter die PIN-Sperre und die Push-Benachrichtigungen, und die Testabdeckung mit Unit- und Snapshot-Tests erhöht. Das Team bestand aus zehn Leuten. 2023 hat mich United Internet für einen zweiten Auftrag zurückgeholt.
   quote:
     name: "Andreas Schmitt"
     job: "Head of Mobile & App Development"
