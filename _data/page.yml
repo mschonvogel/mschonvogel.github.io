@@ -7,6 +7,7 @@ shared:
   linkedin: https://www.linkedin.com/in/schonvogel
   recommendations: https://www.linkedin.com/in/schonvogel/details/recommendations/
   github: https://github.com/mschonvogel
+  crisp_website_id: c198ae33-776e-4e88-ab84-682f9063ff9d
 
 en:
   path: /

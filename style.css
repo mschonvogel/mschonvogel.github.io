@@ -4,6 +4,8 @@
 	--ink: #000;
 	--quiet: #555;
 	--line: #d2d2d2;
+	--highlight: #ffec99;
+	--on-highlight: #000;
 	--serif: "Times New Roman", Times, serif;
 }
 
@@ -14,6 +16,8 @@
 		--ink: #fff;
 		--quiet: #a8a8ad;
 		--line: #3a3a3c;
+		--highlight: #5c4d00;
+		--on-highlight: #fff;
 	}
 }
 
@@ -92,9 +96,8 @@ h1 {
 .role { margin: 0 0 1.25rem; font-style: italic; }
 .pitch { max-width: 40rem; margin: 0 auto; text-wrap: balance; }
 /* highlighter pen: wider than the word, slightly uneven ends */
-.pitch strong { padding: .1em .35em .12em; margin: 0 -.12em; border-radius: .5em .25em .6em .3em; background: #ffec99; font-weight: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.pitch strong { padding: .1em .35em .12em; margin: 0 -.12em; border-radius: .5em .25em .6em .3em; background: var(--highlight); font-weight: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 @media (prefers-color-scheme: dark) {
-	.pitch strong { background: #5c4d00; }
 	.icon.blank { background: #2c2c2e; color: #48484a; }
 }
 
