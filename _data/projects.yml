@@ -253,14 +253,14 @@
       - >-
         A crypto wallet for the EOS blockchain, made for everyday use.
       - >-
-        Spielworks hired me to start the iOS app. I designed the architecture, built the app up to the beta and then hired the developer who took over. Users created an EOS account in three steps, and the app backed up their encrypted private key to their own cloud storage, such as Google Drive. They could send and receive tokens, also by QR code, and protect the wallet with a PIN or biometrics. A version without ads was available as an in-app purchase.
+        Spielworks hired me to build the iOS app from scratch. I designed the architecture, built the app up to the beta and then hired the developer who took over. Users created an EOS account in three steps, and the app backed up their encrypted private key to their own cloud storage, such as Google Drive. They could send and receive tokens, also by QR code, and protect the wallet with a PIN or biometrics. A version without ads was available as an in-app purchase.
       - >-
         One of the core features was the DApp browser. It sat between a decentralized app and the user’s EOS account, and showed a simple interface for signing transactions.
     de:
       - >-
         Ein Krypto-Wallet für die EOS-Blockchain, das für den alltäglichen Gebrauch entwickelt wurde.
       - >-
-        Spielworks hat mich beauftragt, die iOS-App aufzusetzen. Ich habe die Architektur entworfen, die App bis zur Beta gebaut und dann den Entwickler eingestellt, der sie übernommen hat. Nutzer legten in drei Schritten ein EOS-Konto an, und die App sicherte ihren verschlüsselten privaten Schlüssel in ihrem eigenen Cloud-Speicher, zum Beispiel Google Drive. Sie konnten Token senden und empfangen, auch per QR-Code, und das Wallet mit PIN oder Biometrie schützen. Eine Version ohne Werbung gab es als In-App-Kauf.
+        Spielworks hat mich beauftragt, die iOS-App von Grund auf zu entwickeln. Ich habe die Architektur entworfen, die App bis zur Beta gebaut und dann den Entwickler eingestellt, der sie übernommen hat. Nutzer legten in drei Schritten ein EOS-Konto an, und die App sicherte ihren verschlüsselten privaten Schlüssel in ihrem eigenen Cloud-Speicher, zum Beispiel Google Drive. Sie konnten Token senden und empfangen, auch per QR-Code, und das Wallet mit PIN oder Biometrie schützen. Eine Version ohne Werbung gab es als In-App-Kauf.
       - >-
         Eine der Kernfunktionen war der DApp-Browser. Er vermittelte zwischen dezentralen Apps und dem EOS-Konto des Nutzers und bot eine einfache Oberfläche zum Signieren von Transaktionen.
   tech:
@@ -310,16 +310,12 @@
       - >-
         A private pension product.
       - >-
-        After contracting for Vantik, I joined full-time as head of frontend development and built up the frontend stack and team. We delivered the customer web app, the admin tool, the website and the iOS app. As a banking product, it had to comply with the rules of BaFin, the German financial regulator.
-      - >-
-        The registration in the web app was split into small steps, from personal details and tax information to the identity check and the first deposit. Customers could then deposit and withdraw money, set up a savings plan and manage their account with multi-factor authentication. The iOS app showed their balance and handled deposits and withdrawals.
+        After working for Vantik as a freelancer, I joined full-time as head of frontend development and built up the frontend stack and team. We delivered the customer web app, the admin tool, the website and the iOS app: from registration with identity check to deposits, withdrawals and savings plans. As a banking product, it had to comply with the rules of BaFin, the German financial regulator.
     de:
       - >-
         Ein Produkt für die private Altersvorsorge.
       - >-
-        Nach einem Freelance-Auftrag für Vantik bin ich als Head of Frontend Development fest eingestiegen und habe den Frontend-Stack und das Team aufgebaut. Wir haben die Web-App für Kunden, das Admin-Tool, die Website und die iOS-App entwickelt. Als Bankprodukt musste alles den Vorgaben der BaFin entsprechen.
-      - >-
-        Die Registrierung in der Web-App war in kleine Schritte aufgeteilt, von persönlichen Daten und Steuerangaben bis zur Identitätsprüfung und der ersten Einzahlung. Danach konnten Kunden Geld ein- und auszahlen, einen Sparplan einrichten und ihr Konto mit Multi-Faktor-Authentifizierung verwalten. In der iOS-App sah man den Kontostand und konnte Geld ein- und auszahlen.
+        Nachdem ich bereits als Freelancer für Vantik gearbeitet hatte, bin ich als Head of Frontend Development fest eingestiegen und habe den Frontend-Stack und das Team aufgebaut. Wir haben die Web-App für Kunden, das Admin-Tool, die Website und die iOS-App entwickelt: von der Registrierung mit Identitätsprüfung bis zu Ein- und Auszahlungen und Sparplänen. Als Bankprodukt musste alles den Vorgaben der BaFin entsprechen.
   tech:
     - list: "Vue.js, Bootstrap, Express.js, Node.js, Webpack, AWS Cognito, AWS CloudFormation, AWS CloudFront, AWS S3, AWS Lambda, Prismic.io (Headless CMS), Pug"
     - label: { en: "iOS app", de: "iOS-App" }

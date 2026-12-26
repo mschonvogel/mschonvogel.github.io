@@ -20,7 +20,7 @@
 			<h1>{{ team.headline }}</h1>
 			<p class="role">{{ team.role }}</p>
 			<p class="pitch">{{ team.intro }}</p>
-			{% include cta.html root=team.root %}
+			{% include cta.html root=team.root booking=s.booking_team %}
 			<p class="available">{{ team.solo | replace: "<a>", home_link }}</p>
 		</div>
 		{% include corners.html %}
