@@ -4,7 +4,7 @@
 {%- assign other = site.data.team[team.other.lang] -%}
 {%- assign title = team.headline | strip_html | append: " – " | append: s.name | escape -%}
 {%- assign description = team.description | escape -%}
-{%- assign image = site.url | append: "/assets/web/" | append: t.social_image -%}
+{%- assign image = site.url | append: "/assets/web/" | append: team.social_image -%}
 {%- capture mailto %}mailto:{{ s.email }}?subject={{ t.subject | uri_escape }}{% endcapture -%}
 {%- capture home_link %}<a href="{{ team.home }}">{% endcapture -%}
 <!DOCTYPE html>

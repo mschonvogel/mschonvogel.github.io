@@ -5,9 +5,10 @@ en:
   root: ../         # from this page to the top folder
   home: ../         # the start page in the same language
   locale: en_US
+  social_image: social-team.png
   other: { lang: de, label: Deutsch, link: ../de/team/ }
 
-  headline: Hire the team, not the agency.
+  headline: Hire the team, not the <s>agency</s>.
   role: Same work. Fewer people. Less cost.
   description: Freelance developers, designers and managers as a small team for your project. No agency in between. Same work, fewer people, less cost.
   intro: >-
@@ -32,6 +33,7 @@ de:
   root: ../../
   home: ../
   locale: de_DE
+  social_image: social-team-de.png
   other: { lang: en, label: English, link: ../../team/ }
 
   headline: Team statt <s>Agentur</s>.
