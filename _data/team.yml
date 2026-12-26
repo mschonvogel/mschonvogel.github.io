@@ -1,0 +1,55 @@
+# The team page at /team/ and /de/team/. Buttons and contact texts come from page.yml.
+
+en:
+  path: /team/
+  root: ../         # from this page to the top folder
+  home: ../         # the start page in the same language
+  locale: en_US
+  other: { lang: de, label: Deutsch, link: ../de/team/ }
+
+  headline: Hire the team, not the agency.
+  role: Same work. Fewer people. Less cost.
+  description: Freelance developers, designers and managers as a small team for your project. No agency in between. Same work, fewer people, less cost.
+  intro: >-
+    For over 15 years, I’ve worked with a lot of <strong>developers</strong>, <strong>designers</strong> and <strong>managers</strong>. When a project needs a team, I call the best of them.
+  points_title: Why this works
+  points:
+    - title: No agency in the middle
+      text: >-
+        Agencies add layers: account managers, margins, meetings about meetings. We skip all that. You talk to the people doing the work, and you pay for the work.
+    - title: Starting is the hard part
+      text: >-
+        Large companies are good at running things. Starting something new is harder. That’s where we come in.
+    - title: Built with AI from day one
+      text: >-
+        AI doesn’t replace experience. It multiplies it. A senior developer with AI moves faster than a large team without it.
+  contact: What are you working on?
+  logos: Selected clients
+  solo: Just need one person? <a>Hire me directly</a>.
+
+de:
+  path: /de/team/
+  root: ../../
+  home: ../
+  locale: de_DE
+  other: { lang: en, label: English, link: ../../team/ }
+
+  headline: Team statt <s>Agentur</s>.
+  role: Gleiche Arbeit. Weniger Leute. Weniger Kosten.
+  description: Freiberufliche Entwickler, Designer und Manager als kleines Team für Ihr Projekt. Ohne Agentur dazwischen. Gleiche Arbeit, weniger Leute, weniger Kosten.
+  intro: >-
+    In über 15 Jahren habe ich mit vielen <strong>Entwicklern</strong>, <strong>Designern</strong> und <strong>Managern</strong> gearbeitet. Wenn ein Projekt ein Team braucht, rufe ich die besten von ihnen an.
+  points_title: Warum das funktioniert
+  points:
+    - title: Keine Agentur dazwischen
+      text: >-
+        Agenturen bringen Ebenen mit: Account Manager, Aufschläge, Meetings über Meetings. Das lassen wir weg. Sie sprechen direkt mit den Leuten, die die Arbeit machen, und bezahlen die Arbeit.
+    - title: Anfangen ist das Schwerste
+      text: >-
+        Große Unternehmen sind gut darin, Bestehendes zu betreiben. Etwas Neues anzufangen ist schwerer. Da kommen wir ins Spiel.
+    - title: Von Anfang an mit KI
+      text: >-
+        KI ersetzt keine Erfahrung, sie vervielfacht sie. Ein erfahrener Entwickler mit KI ist schneller als ein großes Team ohne.
+  contact: Woran arbeiten Sie gerade?
+  logos: Ausgewählte Kunden
+  solo: Sie brauchen nur eine Person? <a>Beauftragen Sie mich direkt</a>.

@@ -5,36 +5,13 @@
 {%- assign description = t.description | escape -%}
 {%- assign image = site.url | append: "/assets/web/" | append: t.social_image -%}
 {%- capture other_link %}<a href="{{ t.other.link }}" hreflang="{{ t.other.lang }}">{% endcapture -%}
+{%- capture team_link %}<a href="team/">{% endcapture -%}
 {%- capture mailto %}mailto:{{ s.email }}?subject={{ t.subject | uri_escape }}{% endcapture -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
 <head>
 	{% include head-basics.html root=t.root %}
-	<title>{{ title }}</title>
-	<meta name="description" content="{{ description }}">
-	<meta name="author" content="{{ s.name }}">
-	<link rel="canonical" href="{{ site.url }}{{ t.path }}">
-	<link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.data.page.en.path }}">
-	<link rel="alternate" hreflang="de" href="{{ site.url }}{{ site.data.page.de.path }}">
-	<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.data.page.en.path }}">
-	<meta name="robots" content="max-image-preview:large">
-	<meta property="og:type" content="website">
-	<meta property="og:site_name" content="{{ s.name }}">
-	<meta property="og:locale" content="{{ t.locale }}">
-	<meta property="og:locale:alternate" content="{{ other.locale }}">
-	<meta property="og:url" content="{{ site.url }}{{ t.path }}">
-	<meta property="og:title" content="{{ title }}">
-	<meta property="og:description" content="{{ description }}">
-	<meta property="og:image" content="{{ image }}">
-	<meta property="og:image:type" content="image/png">
-	<meta property="og:image:width" content="2400">
-	<meta property="og:image:height" content="1260">
-	<meta property="og:image:alt" content="{{ title }}">
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="{{ title }}">
-	<meta name="twitter:description" content="{{ description }}">
-	<meta name="twitter:image" content="{{ image }}">
-	<meta name="twitter:image:alt" content="{{ title }}">
+	{% include head-meta.html title=title description=description path=t.path path_en=site.data.page.en.path path_de=site.data.page.de.path locale=t.locale other_locale=other.locale image=image %}
 	<script type="application/ld+json">{% include structured-data.html %}</script>
 </head>
 <body>
@@ -44,13 +21,11 @@
 			<h1>{{ s.name }}</h1>
 			<p class="role">{{ t.role }}</p>
 			<p class="pitch">{{ t.intro }}</p>
-			<p class="cta"><a class="button" href="{{ s.booking }}">{{ t.book }}</a> <a class="button secondary" href="{{ mailto }}">{{ t.write }}</a></p>
+			{% include cta.html root=t.root %}
 			<p class="available">{{ t.available | replace: "<a>", other_link }} <a href="#projects">{{ t.previous }}</a></p>
+			<p class="available">{{ t.with_team | replace: "<a>", team_link }}</p>
 		</div>
-		<div class="corners">
-			<p><a href="{{ s.linkedin }}">linkedin</a> <a href="{{ s.github }}">github</a></p>
-			<p><a href="{{ mailto }}">{{ s.email }}</a></p>
-		</div>
+		{% include corners.html %}
 	</header>
 
 	<main>
@@ -62,11 +37,7 @@
 		</section>
 	</main>
 
-	<footer class="contact">
-		<h2>{{ t.contact }}</h2>
-		<p class="cta"><a class="button" href="{{ s.booking }}">{{ t.book }}</a> <a class="button secondary" href="{{ mailto }}">{{ s.email }}</a></p>
-		<p class="also"><a href="{{ s.linkedin }}">linkedin</a> <a href="{{ s.github }}">github</a></p>
-	</footer>
+	{% include contact.html %}
 
 	<script>
 {% include screenshots.js %}	</script>

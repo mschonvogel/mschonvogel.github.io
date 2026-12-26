@@ -24,6 +24,7 @@ en:
   write: Email me
   subject: Project inquiry
   available: Available for freelance projects. I speak <a>German</a> and English.   # <a> links to the other language
+  with_team: Also available <a>with a team</a>.   # <a> links to the team page
   previous: Previous projects
   contact: Tell me about your project
 
@@ -63,6 +64,7 @@ de:
   write: E-Mail schreiben
   subject: Projektanfrage
   available: Verfügbar für freiberufliche Projekte. Ich spreche Deutsch und <a>Englisch</a>.
+  with_team: Auch <a>mit Team</a> verfügbar.
   previous: Bisherige Projekte
   contact: Worum geht es in Ihrem Projekt?
 

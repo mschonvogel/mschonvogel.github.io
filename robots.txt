@@ -1,2 +1,4 @@
 user-agent: *
 disallow: /assets/about*
+
+sitemap: https://schonvogel.com/sitemap.xml

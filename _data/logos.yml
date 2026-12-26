@@ -1,0 +1,8 @@
+# Client logos, white on transparent, cut from assets/linkedin-social-image.png. Size in pixels.
+- { name: Boston Consulting Group, file: logo-bcg.png, width: 210, height: 53 }
+- { name: Data4Life, file: logo-data4life.png, width: 85, height: 69 }
+- { name: S-Markt & Mehrwert, file: logo-markt-mehrwert.png, width: 290, height: 50 }
+- { name: GMX, file: logo-gmx.png, width: 152, height: 50 }
+- { name: Mail.com, file: logo-mail-com.png, width: 208, height: 55 }
+- { name: Bunch, file: logo-bunch.png, width: 215, height: 51 }
+- { name: Wine in Black, file: logo-wine-in-black.png, width: 325, height: 56 }

@@ -1,0 +1,8 @@
+<section class="logos" aria-labelledby="logos-title">
+			<h2 id="logos-title">{{ include.heading }}</h2>
+			<ul>
+				{%- for logo in site.data.logos %}
+				<li><img src="{{ include.root }}assets/web/{{ logo.file }}" width="{{ logo.width | times: 0.4 | round }}" height="{{ logo.height | times: 0.4 | round }}" alt="{{ logo.name | escape }}" loading="lazy"></li>
+				{%- endfor %}
+			</ul>
+		</section>

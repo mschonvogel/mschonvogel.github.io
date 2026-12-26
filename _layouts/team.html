@@ -1,0 +1,46 @@
+{%- assign t = site.data.page[page.lang] -%}
+{%- assign s = site.data.page.shared -%}
+{%- assign team = site.data.team[page.lang] -%}
+{%- assign other = site.data.team[team.other.lang] -%}
+{%- assign title = team.headline | strip_html | append: " – " | append: s.name | escape -%}
+{%- assign description = team.description | escape -%}
+{%- assign image = site.url | append: "/assets/web/" | append: t.social_image -%}
+{%- capture mailto %}mailto:{{ s.email }}?subject={{ t.subject | uri_escape }}{% endcapture -%}
+{%- capture home_link %}<a href="{{ team.home }}">{% endcapture -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+	{% include head-basics.html root=team.root %}
+	{% include head-meta.html title=title description=description path=team.path path_en=site.data.team.en.path path_de=site.data.team.de.path locale=team.locale other_locale=other.locale image=image %}
+</head>
+<body>
+	<header class="landing team">
+		<a class="language" href="{{ team.other.link }}" lang="{{ team.other.lang }}" hreflang="{{ team.other.lang }}">{{ team.other.label }}</a>
+		<div class="intro">
+			<h1>{{ team.headline }}</h1>
+			<p class="role">{{ team.role }}</p>
+			<p class="pitch">{{ team.intro }}</p>
+			{% include cta.html root=team.root %}
+			<p class="available">{{ team.solo | replace: "<a>", home_link }}</p>
+		</div>
+		{% include corners.html %}
+	</header>
+
+	<main class="split">
+		<section class="points" aria-labelledby="points-title">
+			<h2 id="points-title">{{ team.points_title }}</h2>
+			<ul>
+				{%- for point in team.points %}
+				<li><h3>{{ point.title }}</h3><p>{{ point.text }}</p></li>
+				{%- endfor %}
+			</ul>
+		</section>
+		{% include logos.html heading=team.logos root=team.root %}
+	</main>
+
+	{% include contact.html heading=team.contact %}
+
+	<script>
+{% include chat.js %}	</script>
+</body>
+</html>
