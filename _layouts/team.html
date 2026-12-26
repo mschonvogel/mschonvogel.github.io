@@ -26,7 +26,8 @@
 		{% include corners.html %}
 	</header>
 
-	<main class="split">
+	<main>
+	<div class="split">
 		<section class="points" aria-labelledby="points-title">
 			<h2 id="points-title">{{ team.points_title }}</h2>
 			<ul>
@@ -36,6 +37,20 @@
 			</ul>
 		</section>
 		{% include logos.html heading=team.logos root=team.root %}
+	</div>
+	<section class="quotes" aria-labelledby="quotes-title">
+		<div class="box">
+		<h2 id="quotes-title">{{ team.quotes }}</h2>
+		<div class="list">
+			{%- for project in site.data.projects %}{% if project.quote %}
+			<figure>
+				<blockquote{% unless page.lang == "en" %} lang="en"{% endunless %}>{{ project.quote.text | escape }}</blockquote>
+				<figcaption>{% if project.icon %}<img class="icon" src="{{ team.root }}assets/web/{{ project.icon }}" width="48" height="48" alt="" loading="lazy">{% endif %}<span class="who"><span class="name">{{ project.quote.name }}</span> {{ project.quote.job | escape }}, {{ project.client[page.lang] | default: project.client | escape }}, <a href="{{ s.recommendations }}">{{ t.on_linkedin }}</a></span></figcaption>
+			</figure>
+			{%- endif %}{% endfor %}
+		</div>
+		</div>
+	</section>
 	</main>
 
 	{% include contact.html heading=team.contact %}

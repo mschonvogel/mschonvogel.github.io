@@ -231,6 +231,30 @@ figcaption { font-size: 1rem; line-height: 1.4; color: var(--quiet); }
 	.split .logos { grid-area: 2 / 1; align-self: end; padding: 3rem 4rem 0 0; }
 }
 
+/* Quotes */
+
+.quotes { padding: 4.5rem 1.25rem; background: var(--paper); text-align: center; }
+.quotes .box { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem 3rem; border: 1px solid var(--line); border-radius: 1rem; }
+.quotes h2 { width: fit-content; margin: 0 auto 1rem; padding: 0 1rem; background: var(--paper); font-size: clamp(2rem, 1.25rem + 2.5vw, 3rem); font-weight: 400; line-height: 1; letter-spacing: -0.03em; transform: translateY(-50%); }
+.quotes .list { display: grid; max-width: 40rem; margin: 0 auto; }
+.quotes figure { display: grid; justify-items: center; gap: 1.25rem; margin: 0; padding: 0; border: 0; }
+.quotes figure + figure { margin-top: 2.5rem; }
+.quotes figure + figure::before { content: ""; order: -2; width: 2.5rem; height: 1px; margin-bottom: 1.5rem; background: var(--line); }
+.quotes blockquote { margin: 0; font: 1.375rem/1.35 var(--serif); }
+.quotes figcaption { display: contents; font-size: 0.875rem; line-height: 1.45; }
+.quotes .icon { order: -1; width: 2.75rem; height: 2.75rem; }
+.quotes .who { display: block; font-size: 0.875rem; line-height: 1.45; color: var(--quiet); }
+.quotes .name { display: block; font-size: 1rem; color: var(--ink); }
+@media (min-width: 56em) {
+	.quotes { padding: 6rem 2rem; }
+	.quotes .box { padding: 0 2rem 4.5rem; }
+	.quotes h2 { padding: 0 1.75rem; margin-bottom: 1.5rem; }
+	.quotes .list { grid-template-columns: 1fr 1fr; max-width: none; }
+	.quotes figure { grid-row: span 3; grid-template-rows: subgrid; padding: 0 3.5rem; }
+	.quotes figure + figure { margin-top: 0; border-left: 1px solid var(--line); }
+	.quotes figure + figure::before { content: none; }
+}
+
 /* Client logos */
 
 .logos { padding-top: 4rem; }
